@@ -7,7 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1KkFrgU6P5XMx91D3vZj32TRECFnU8MDd
 """
 
-!pip install streamlit pymupdf chromadb sentence-transformers rank-bm25 transformers torch numpy
 
 import streamlit as st
 import fitz  # PyMuPDF
