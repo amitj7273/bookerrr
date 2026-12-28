@@ -6,4 +6,3 @@ rank-bm25
 transformers
 torch
 numpy
-fitz
