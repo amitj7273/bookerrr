@@ -1,7 +1,8 @@
+streamlit
 pymupdf
 chromadb
 sentence-transformers
 rank-bm25
-streamlit
 transformers
 torch
+numpy
