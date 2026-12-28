@@ -21,7 +21,7 @@ from transformers import pipeline
 # CONFIGURATION
 # ---------------------------------------------------------
 EMBEDDING_MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
-LLM_MODEL_NAME = "microsoft/Phi-4-mini-instruct"
+LLM_MODEL_NAME = "Qwen/Qwen2.5-0.5B-Instruct"
 
 CHUNK_SIZE = 800
 CHUNK_OVERLAP = 150
@@ -40,8 +40,7 @@ def load_llm():
     return pipeline(
         "text-generation",
         model=LLM_MODEL_NAME,
-        torch_dtype=torch.bfloat16 if torch.cuda.is_available() else torch.float32,
-        device_map="auto"
+        torch_dtype=torch.bfloat16 if torch.cuda.is_available() else torch.float32
     )
 
 
