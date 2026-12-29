@@ -16,15 +16,28 @@ import chromadb
 from sentence_transformers import SentenceTransformer
 from rank_bm25 import BM25Okapi
 from transformers import pipeline
-
+from google import genai
 # ---------------------------------------------------------
 # CONFIGURATION
 # ---------------------------------------------------------
 EMBEDDING_MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
-LLM_MODEL_NAME = "Qwen/Qwen2.5-0.5B-Instruct"
-
+LLM_MODEL_NAME = "gemini-3.5-flash-lite"
 CHUNK_SIZE = 800
 CHUNK_OVERLAP = 150
+st.secrets["GEMINI_API_KEY"]
+@st.cache_resource
+def load_llm():
+    api_key = st.secrets["GEMINI_API_KEY"]
+    return genai.Client(api_key=api_key)
+
+
+def ask_llm(client, system_prompt, user_prompt, max_new_tokens=350):
+    full_prompt = f"{system_prompt}\n\n{user_prompt}"
+    response = client.models.generate_content(
+        model=LLM_MODEL_NAME,
+        contents=full_prompt,
+    )
+    return response.text
 
 
 # ---------------------------------------------------------
@@ -33,15 +46,6 @@ CHUNK_OVERLAP = 150
 @st.cache_resource
 def load_embedding_model():
     return SentenceTransformer(EMBEDDING_MODEL_NAME)
-
-
-@st.cache_resource
-def load_llm():
-    return pipeline(
-        "text-generation",
-        model=LLM_MODEL_NAME,
-        torch_dtype=torch.float32
-    )
 
 
 # ---------------------------------------------------------
