@@ -3,6 +3,5 @@ pymupdf
 chromadb
 sentence-transformers
 rank-bm25
-transformers
-torch
+google-genai
 numpy
