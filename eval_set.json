@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "topic": "Regional Trade Agreements & Multilateralism (Unit I)",
+    "article": "India's recent bilateral trade pacts with the EU and proposed CEPA with Canada aim to expand market access and boost GDP, though economists debate whether proliferating regional agreements weaken multilateral WTO negotiations.",
+    "query": "Which academic topics explain the rise of regional trade agreements and their tension with multilateralism?",
+    "relevant_pages": [22, 23]
+  },
+  {
+    "id": 2,
+    "topic": "Sanitary & Phytosanitary Barriers (Unit I)",
+    "article": "European regulators rejected several shipments of Indian mangoes and spices citing pesticide residue levels above permitted limits. Exporters argue these strict health standards act as disguised protectionism that raises compliance costs.",
+    "query": "What trade policy concept explains strict health and pesticide standards on agricultural imports?",
+    "relevant_pages": [19, 20]
+  },
+  {
+    "id": 3,
+    "topic": "WTO Subsidies & Box Classifications (Unit I)",
+    "article": "A WTO dispute panel reviewed domestic agricultural and industrial subsidies, noting that direct cost-reducing incentives create an artificial comparative advantage and distort global competition.",
+    "query": "How does international economics classify and evaluate production subsidies under WTO rules?",
+    "relevant_pages": [23]
+  },
+  {
+    "id": 4,
+    "topic": "Comparative Advantage & Opportunity Cost (Unit II)",
+    "article": "Even though a major economy can manufacture both semiconductors and textiles more efficiently than a smaller trading partner, both nations gain by specializing in the sector with the lower relative opportunity cost and trading.",
+    "query": "Which trade theory explains mutually beneficial trade when one country is more productive in both goods?",
+    "relevant_pages": [36, 37, 38, 39, 42, 43]
+  },
+  {
+    "id": 5,
+    "topic": "Heckscher-Ohlin & Factor Endowments (Unit II)",
+    "article": "Labour-abundant economies continue to dominate apparel and footwear exports, while capital-abundant nations specialize in machinery and precision engineering. Economists link this trade pattern to relative factor abundance and factor-price equalization.",
+    "query": "Which theory explains why countries export goods intensive in their abundant factors?",
+    "relevant_pages": [47, 48, 49, 50, 51, 52, 54, 55]
+  },
+  {
+    "id": 6,
+    "topic": "Trade Creation vs. Trade Diversion in Customs Unions (Unit III)",
+    "article": "When a regional bloc eliminates internal tariffs while keeping a common external tariff, member countries may shift imports away from lower-cost outside producers toward higher-cost regional partners, potentially reducing net welfare.",
+    "query": "How do economists measure the welfare gain or loss from forming a customs union?",
+    "relevant_pages": [116, 117, 118, 119, 120, 121, 122]
+  },
+  {
+    "id": 7,
+    "topic": "Immiserizing Growth (Unit III)",
+    "article": "A major commodity exporter rapidly expanded output through productivity gains, yet world prices plunged due to inelastic foreign demand. Economists warn the resulting collapse in export prices could leave the nation worse off overall.",
+    "query": "What concept explains how export-led growth can actually lower a country's national welfare?",
+    "relevant_pages": [94, 95, 96, 97]
+  },
+  {
+    "id": 8,
+    "topic": "Prebisch-Singer Hypothesis & Terms of Trade (Unit IV)",
+    "article": "Developing nations heavily reliant on primary agricultural exports continue to struggle with deteriorating export-to-import price ratios relative to industrial goods, limiting their long-term capacity to import capital equipment.",
+    "query": "Which theory explains the secular decline in the terms of trade for primary commodity exporters?",
+    "relevant_pages": [126, 127, 128, 129, 130, 131]
+  },
+  {
+    "id": 9,
+    "topic": "Tariffs vs. Quotas & Effective Rate of Protection (Unit IV)",
+    "article": "The government exempted raw wool imports from duty while keeping a 10% tariff on finished suits to shield domestic garment makers. Analysts note the actual protection on domestic value added is far higher than the headline tariff rate.",
+    "query": "How is protection on domestic value added measured when raw materials face lower tariffs than finished goods?",
+    "relevant_pages": [143, 144]
+  },
+  {
+    "id": 10,
+    "topic": "Balance of Payments & J-Curve Effect (Unit V)",
+    "article": "Following a sharp currency depreciation, the country's trade deficit initially widened as import bills rose in domestic currency terms before export volumes responded to lower foreign prices over the following quarters.",
+    "query": "Which open-economy macroeconomics concept explains why currency devaluation worsens the trade balance before improving it?",
+    "relevant_pages": [163, 164]
+  }
+]
