@@ -164,14 +164,6 @@ def hybrid_search(query, chunks, collection, bm25, embed_model, top_k=5, pool=15
 # ---------------------------------------------------------
 # STEP 4: LLM HELPERS
 # ---------------------------------------------------------
-def ask_llm(pipe, system_prompt, user_prompt, max_new_tokens=350):
-    messages = [
-        {"role": "system", "content": system_prompt},
-        {"role": "user", "content": user_prompt}
-    ]
-    out = pipe(messages, max_new_tokens=max_new_tokens, do_sample=False)
-    return out[0]["generated_text"][-1]["content"]
-
 
 def extract_concepts(pipe, news_article, user_query):
     sys_prompt = (
