@@ -40,7 +40,7 @@ def load_llm():
     return pipeline(
         "text-generation",
         model=LLM_MODEL_NAME,
-        torch_dtype=torch.bfloat16 if torch.cuda.is_available() else torch.float32
+        torch_dtype=torch.float32
     )
 
 
